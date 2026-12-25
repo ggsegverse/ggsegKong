@@ -49,17 +49,18 @@ networks <- c(
 net_rx <- paste0("^(", paste(networks, collapse = "|"), ")")
 
 clean_kong2022 <- function(atlas) {
-  stripped <- sub("^17networks_(LH|RH)_", "", atlas$core$region)
-  net <- regmatches(stripped, regexpr(net_rx, stripped))
-  network_df <- unique(data.frame(
-    region = stripped,
-    network = net,
+  # `region` is derived from the label, so it arrives as "17networks lh defaultc phc";
+  # `display` keeps the source spelling "17networks_LH_DefaultC_PHC" the network is read from.
+  display <- sub("^17networks_(LH|RH)_", "", atlas_display(atlas))
+  network_df <- data.frame(
+    label = atlas_labels(atlas),
+    network = sub(paste0(net_rx, ".*$"), "\\1", display),
     stringsAsFactors = FALSE
-  ))
+  )
 
   atlas |>
-    atlas_region_rename("^17networks_(LH|RH)_", "") |>
-    atlas_core_add(network_df, by = "region")
+    atlas_region_rename("^17networks (lh|rh) ", "", match_on = "region") |>
+    atlas_core_add(network_df, by = "label")
 }
 
 # ── Build each atlas variant ───────────────�
@@ -88,9 +89,9 @@ for (res in parcels) {
     atlas_name = atlas_name,
     output_dir = file.path("data-raw", atlas_name),
     skip_existing = TRUE,
-    cleanup = FALSE,
-    tolerance = 0.1 * 100 / res
+    cleanup = FALSE
   ) |>
+    atlas_polish(keep = 0.2) |>
     atlas_region_contextual("unknown|Background", "label") |>
     clean_kong2022()
 
