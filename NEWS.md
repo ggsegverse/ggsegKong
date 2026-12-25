@@ -1,4 +1,4 @@
-# ggsegKong 1.0.3
+# ggsegKong 2.0.0
 
 - `kong2019` and all `kong2022_*` parcellations are rebuilt with the current
   ggseg.extra pipeline as S7 `ggseg_atlas` objects. The label sets are
