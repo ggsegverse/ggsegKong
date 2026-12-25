@@ -24,7 +24,7 @@ for (nm in atlas_names) {
           show.legend = FALSE
         ) +
         scale_fill_manual(
-          values = atlas$palette,
+          values = ggseg.formats::atlas_palette(atlas),
           na.value = "grey"
         ) +
         theme_void()
