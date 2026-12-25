@@ -235,7 +235,7 @@ kong2019 <- create_cortical_from_annotation(
 
 
 kong2019 <- kong2019 |>
-  ggseg.formats::atlas_region_rename("17Networks_(\\d+)", "\\1") |>
+  ggseg.formats::atlas_region_rename("^17networks ", "", match_on = "region") |>
   ggseg.formats::atlas_region_contextual("17Networks_1$", "label")
 
 
