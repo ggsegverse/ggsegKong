@@ -38,13 +38,23 @@ for (res in parcels) {
 
 # ── 17 networks from Kong 2022 (for network-column derivation) ──
 networks <- c(
-  "VisualA", "VisualB", "VisualC",
-  "SomMotA", "SomMotB",
-  "DorsAttnA", "DorsAttnB",
-  "SalVenAttnA", "SalVenAttnB",
-  "ContA", "ContB", "ContC",
-  "DefaultA", "DefaultB", "DefaultC",
-  "Language", "Aud"
+  "VisualA",
+  "VisualB",
+  "VisualC",
+  "SomMotA",
+  "SomMotB",
+  "DorsAttnA",
+  "DorsAttnB",
+  "SalVenAttnA",
+  "SalVenAttnB",
+  "ContA",
+  "ContB",
+  "ContC",
+  "DefaultA",
+  "DefaultB",
+  "DefaultC",
+  "Language",
+  "Aud"
 )
 net_rx <- paste0("^(", paste(networks, collapse = "|"), ")")
 
