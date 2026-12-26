@@ -10,7 +10,7 @@
 [![r-universe](https://ggseg.r-universe.dev/badges/ggsegKong.png)](https://ggseg.r-universe.dev/ggsegKong)
 <!-- badges: end -->
 
-Kong cortical parcellation atlases for the ggseg ecosystem. Includes the
+Kong cortical parcellation atlases for the ggsegverse. Includes the
 Kong 2019 individual-specific parcellation and Kong 2022
 multi-resolution parcellations (100-1000 parcels).
 
