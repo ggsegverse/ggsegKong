@@ -58,6 +58,7 @@ pak::pak("ggsegverse/ggsegKong")
 ```{r}
 #| label: kong2019
 library(ggseg)
+library(ggseg.formats)
 library(ggsegKong)
 
 plot(kong2019())
