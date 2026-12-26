@@ -88,7 +88,7 @@ for (res in parcels) {
     input_annot = annot_files,
     atlas_name = atlas_name,
     output_dir = file.path("data-raw", atlas_name),
-    skip_existing = TRUE,
+    skip_existing = FALSE,
     cleanup = FALSE
   ) |>
     atlas_polish(keep = 0.2) |>
