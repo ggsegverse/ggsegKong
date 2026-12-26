@@ -1,3 +1,9 @@
+# ggsegKong 2.0.2
+
+- `kong2022_900` draws `rh_17networks_RH_DefaultA_FPole_1` again: the
+  rebuilt pipeline grows a parcel no 2D camera can see over its neighbours
+  for the projection, so the label set is complete at 900
+
 # ggsegKong 2.0.1
 
 - The package describes itself as part of the ggsegverse
