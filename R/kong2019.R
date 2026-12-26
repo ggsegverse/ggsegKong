@@ -13,7 +13,6 @@
 #'   *Cerebral Cortex*, 29(6):2533-2551.
 #'   \doi{10.1093/cercor/bhy123}
 #'
-#' @import ggseg.formats
 #' @return A [ggseg.formats::ggseg_atlas] object (cortical).
 #' @export
 #' @examples

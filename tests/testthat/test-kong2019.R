@@ -1,6 +1,4 @@
-atlas_names <- c(
-  "kong2019"
-)
+atlas_names <- "kong2019"
 
 for (nm in atlas_names) {
   atlas <- do.call(nm, list())
