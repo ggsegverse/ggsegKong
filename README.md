@@ -41,6 +41,7 @@ pak::pak("ggsegverse/ggsegKong")
 
 ``` r
 library(ggseg)
+library(ggseg.formats)
 library(ggsegKong)
 
 plot(kong2019())
