@@ -1,14 +1,14 @@
 <urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
-<url><loc>/404.html</loc></url>
-<url><loc>/LICENSE-text.html</loc></url>
-<url><loc>/LICENSE.html</loc></url>
-<url><loc>/authors.html</loc></url>
-<url><loc>/copilot-instructions.html</loc></url>
-<url><loc>/index.html</loc></url>
-<url><loc>/news/index.html</loc></url>
-<url><loc>/reference/ggsegKong-package.html</loc></url>
-<url><loc>/reference/index.html</loc></url>
-<url><loc>/reference/kong2019.html</loc></url>
-<url><loc>/reference/kong2022_100.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegKong/404.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegKong/LICENSE-text.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegKong/LICENSE.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegKong/authors.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegKong/copilot-instructions.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegKong/index.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegKong/news/index.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegKong/reference/ggsegKong-package.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegKong/reference/index.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegKong/reference/kong2019.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegKong/reference/kong2022_100.html</loc></url>
 </urlset>
 
